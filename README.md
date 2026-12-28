@@ -6,13 +6,13 @@ Welcome to my PPS Self-Learning Activity Repository. This repository contains my
 
 👨‍🎓 Student Details
 
-- Name: Parth Shesharao Murmare
-- Roll Number: 109
+- Name: Siddhant Arunendra Singh
+- Roll Number: 103
 - Branch: Computer Science and Engineering (AIML)
 - Division: F
 - College: D. Y. Patil College of Engineering and Technology, Kolhapur
 - Academic Year: 2026–2027
-- GitHub : https://github.com/parthmurmare/PPS-Self-Learning/tree/main
+- GitHub : https://github.com/SiddhantSingh347/PPS-Self-Learning/tree/main
 
 🎯 Objectives
 
